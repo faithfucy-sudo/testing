@@ -1,0 +1,8 @@
+{
+  "name": "Remix Pahang Water Intelligence Network",
+  "description": "AI-powered Non-Revenue Water (NRW) and water loss intelligence dashboard for Pahang state, featuring interactive topological network schematic, predictive plant-level risk matrix, ML model explainability, and water conservation simulation engine grounded in PAIP operational audits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
